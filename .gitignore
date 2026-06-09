@@ -1,0 +1,34 @@
+.DS_Store
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.streamlit/cache/
+reports/
+logs/
+node_modules/
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/cache/
+.env
+reports/
+
+
+initial_prompt.md
+initital_prompt.md
+initial prompt.md
+**/initial_prompt.md
+**/initital_prompt.md
+**/initial prompt.md
